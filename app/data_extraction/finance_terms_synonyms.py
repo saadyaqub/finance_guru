@@ -45,7 +45,6 @@ SYNONYM_MAP = {
         "stock",
         "inventory (net)",
         "inventory net",
-        "closing inventory",
         "inventory balance",
     ],
     "cash_and_cash_equivalents": [
