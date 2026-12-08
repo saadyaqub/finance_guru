@@ -26,7 +26,7 @@ class RawExtractedItems(BaseModel):
         ge=1, 
         description="1-based row index in Excel"
     )
-    column_label: Optional[str] = Field(
+    label_column: Optional[str] = Field(
         default=None, 
         description="Column identifier for the label (e.g., 'Col_1')"
     )

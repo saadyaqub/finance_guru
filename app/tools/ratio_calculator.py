@@ -171,12 +171,15 @@ def equity_multiplier(total_equity: float, total_assets: float) -> float:
         total_equity  (float): Total equity of the company.
         total_assets (float): Total assets of the company.
     Returns:
-        float: Equity multiplier ratio calculated as total liabilities / total assets.
+        float: Equity multiplier ratio calculated as total assets / total equity.
     Raises:
         ValueError: If total_assets is zero.
+        ValueError: If total_equity is zero.
     """
     if total_assets == 0:
         raise ValueError("Total assets cannot be zero")
+    if total_equity == 0:
+        raise ValueError("Total equity cannot be zero")
     return total_assets / total_equity
 
 
